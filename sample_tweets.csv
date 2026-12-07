@@ -1,0 +1,31 @@
+id,username,handle,created_at,text,sentiment,compound,confidence,likes,retweets
+1166,"Tom Becker","tbecker",2026-12-06T15:04:06.010Z,"Congrats to the AI team! Excellent launch, superb quality, customers are going to love this.",Positive,0.9604,0.94,618,53
+1170,"Hannah Scott","hscott",2026-12-06T13:02:34.448Z,"Huge win for AI today — brilliant execution, beautiful design, and it just works perfectly. Highly recommend! 👏",Positive,0.9493,0.932,455,179
+1160,"Lucas Meyer","lmeyer",2026-12-06T05:14:11.166Z,"Huge win for AI today — brilliant execution, beautiful design, and it just works perfectly. Highly recommend! 👏",Positive,0.9493,0.932,214,4
+1157,"Tom Becker","tbecker",2026-12-06T00:37:56.609Z,"Wow. AI exceeded every expectation. Amazing experience from start to finish, thank you! ❤️",Positive,0.9091,0.902,271,15
+1178,"Ben Carter","bencarter",2026-12-05T21:22:00.873Z,"AI event starts at 6pm today. Agenda includes three panels and a Q&A session.",Neutral,0,0.918,257,18
+1154,"Nina Kowalski","nina_k",2026-12-05T18:43:23.261Z,"AI just keeps getting better. Incredible work, truly impressive and so helpful for everyone.",Positive,0.8645,0.868,1023,9
+1172,"Priya Patel","priya_codes",2026-12-05T16:19:03.822Z,"AI just keeps getting better. Incredible work, truly impressive and so helpful for everyone.",Positive,0.8645,0.868,725,125
+1153,"Yuki Tanaka","yuki_t",2026-12-05T08:24:28.591Z,"News roundup mentions AI alongside several other launches this quarter.",Neutral,0,0.918,339,32
+1165,"Elena Rossi","elena_r",2026-12-05T03:21:20.711Z,"AI feels like a scam lately — fake promises, spam everywhere, zero accountability. 💔",Negative,-0.8689,0.872,792,252
+1152,"Omar Farouk","omar_f",2026-12-04T18:46:58.088Z,"AI just keeps getting better. Incredible work, truly impressive and so helpful for everyone.",Positive,0.8645,0.868,600,81
+1159,"Liam O'Connor","liamoc",2026-12-04T08:25:25.149Z,"AI is my favourite right now. Wonderful, inspiring and worth every minute. Keep it up! 🎉",Positive,0.9387,0.924,480,162
+1177,"James Rivera","jrivera",2026-12-04T01:42:25.922Z,"Terrible update from AI. It made everything worse, confusing and slow. Please roll this back.",Negative,-0.7887,0.812,526,2
+1156,"Yuki Tanaka","yuki_t",2026-12-03T18:02:56.341Z,"Positive vibes only for AI today. Strong results, happy users, bright future ahead ✨",Positive,0.8779,0.878,297,93
+1167,"James Rivera","jrivera",2026-12-03T05:39:45.998Z,"The new AI update is fantastic — smooth, powerful and genuinely useful. A total game-changer 🔥",Positive,0.9274,0.916,598,35
+1179,"Zara Ahmed","zara_ahmed",2026-12-02T23:29:49.940Z,"Really disappointed with AI today. Slow, buggy and frustrating — this needs to be fixed urgently.",Negative,-0.8705,0.873,927,10
+1164,"Lucas Meyer","lmeyer",2026-12-02T23:14:24.160Z,"AI — thread with sources, dates and official statements for reference.",Neutral,0,0.918,201,16
+1173,"Grace Liu","grace_liu",2026-12-02T21:16:08.126Z,"AI — thread with sources, dates and official statements for reference.",Neutral,0,0.918,102,14
+1158,"Noah Kim","noahkim",2026-12-02T16:35:54.416Z,"Really impressed by AI — smart, helpful and beautifully built. This is how you do it.",Positive,0.7776,0.803,267,183
+1168,"Maya Chen","maya_builds",2026-12-02T16:33:13.712Z,"The new AI update is fantastic — smooth, powerful and genuinely useful. A total game-changer 🔥",Positive,0.9274,0.916,975,11
+1161,"Maya Chen","maya_builds",2026-12-01T22:28:03.963Z,"Great news on AI! Growth, momentum and real impact. Proud to support this. #AI",Positive,0.922,0.911,64,137
+1162,"Ava Thompson","ava_t",2026-12-01T14:45:27.590Z,"Outrageous pricing from AI — overpriced, underwhelming and not worth it. Total waste of money.",Negative,-0.822,0.836,615,64
+1163,"Ben Carter","bencarter",2026-12-01T06:21:11.073Z,"AI event starts at 6pm today. Agenda includes three panels and a Q&A session.",Neutral,0,0.918,185,33
+1155,"Ben Carter","bencarter",2026-12-01T03:33:00.300Z,"Does anyone have a link to the AI documentation? Looking for the official guide.",Neutral,0,0.918,37,22
+1176,"Noah Kim","noahkim",2026-12-01T01:01:40.655Z,"Positive vibes only for AI today. Strong results, happy users, bright future ahead ✨",Positive,0.8779,0.878,142,144
+1175,"Tom Becker","tbecker",2026-11-30T17:10:22.403Z,"Poll: how often do you use AI? Daily, weekly, monthly or never? Vote below.",Neutral,0,0.918,63,7
+1169,"Zara Ahmed","zara_ahmed",2026-11-30T13:50:20.868Z,"Really impressed by AI — smart, helpful and beautifully built. This is how you do it.",Positive,0.7776,0.803,215,144
+1150,"Zara Ahmed","zara_ahmed",2026-11-30T13:46:53.149Z,"Terrible update from AI. It made everything worse, confusing and slow. Please roll this back.",Negative,-0.7887,0.812,108,66
+1151,"Tom Becker","tbecker",2026-11-30T13:15:39.442Z,"Frustrated with AI. Support ignores you, bugs never get fixed, quality keeps declining.",Negative,-0.5062,0.6,462,38
+1171,"Grace Liu","grace_liu",2026-11-30T10:37:25.353Z,"AI feels like a scam lately — fake promises, spam everywhere, zero accountability. 💔",Negative,-0.8689,0.872,228,119
+1174,"Yuki Tanaka","yuki_t",2026-11-30T02:25:11.348Z,"Positive vibes only for AI today. Strong results, happy users, bright future ahead ✨",Positive,0.8779,0.878,272,84
